@@ -1,0 +1,305 @@
+.simple-box {
+            width: 700px;
+            height: 120px;
+            background-color: #f7ecf5;
+            border: 1px solid #A2809D;
+            padding: 20px;
+            margin: 20px;
+            position: absolute;
+            left: 300px;
+            top: -50px;
+        }
+.my-link {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    left: -50px;
+   
+}
+.simple-box2 {
+            width: 700px;
+            height: 120px;
+            background-color: #000000;
+            border: 1px solid #000000;
+            padding: 20px;
+            margin: 20px;
+            position: absolute;
+            left: 300px;
+            top: 1999px;
+        }
+.polosa{
+            width: 730px; /* ширина */
+            height: 2px; /* высота */
+            background-color: #d8cfcf;
+            border: 1px solid #d8cfcf;
+            padding: 5px;  
+            margin: 5px;
+            position: absolute;
+            left: 315px;
+            top: 127px;
+}
+.polosa2{
+            width: 730px; /* ширина */
+            height: 2px; /* высота */
+            background-color: #d8cfcf;
+            border: 1px solid #d8cfcf;
+            padding: 5px;  
+            margin: 5px;
+            position: absolute;
+            left: 315px;
+            top: 325px;
+}
+.polosa3{
+            width: 730px; /* ширина */
+            height: 2px; /* высота */
+            background-color: #d8cfcf;
+            border: 1px solid #d8cfcf;
+            padding: 5px;  
+            margin: 5px;
+            position: absolute;
+            left: 315px;
+            top: 1600px;
+}
+.polosa4{
+            width: 730px; /* ширина */
+            height: 2px; /* высота */
+            background-color: #d8cfcf;
+            border: 1px solid #d8cfcf;
+            padding: 5px;  
+            margin: 5px;
+            position: absolute;
+            left: 315px;
+            top: 2000px;
+}
+.miniboksraz{
+            width: 70px;
+            height: 30px;
+            background-color: #ffffff;
+            border: 1px solid #000000;
+            position: absolute;
+            left: 350px;
+            top: 10px; 
+            text-align: center;
+           
+            
+}
+.miniboksdva{
+            width: 70px;
+            height: 30px;
+            background-color: #ffffff;
+            border: 1px solid #000000;
+            position: absolute;
+            left: 450px;
+            top: 10px;
+            font-size: 11px;
+            
+}
+.minibokstri{
+            width: 70px;
+            height: 30px;
+            background-color: #ffffff;
+            border: 1px solid #000000;
+            position: absolute;
+            left: 350px;
+            top: 70px;
+            text-align: center;
+            
+            
+}
+.minibokschet{
+            width: 70px;
+            height: 30px;
+            background-color: #ffffff;
+            border: 1px solid #000000;
+            position: absolute;
+            left: 450px;
+            top: 70px;
+            text-align: center;
+            
+            
+}
+.minibokscpyat{
+            width: 70px;
+            height: 30px;
+            background-color: #ffffff;
+            border: 1px solid #000000;
+            position: absolute;
+            left: 875px;
+            top: 10px;
+            font-size: 12px;
+            text-align: left;
+            
+            
+            
+}
+.minibokscshest{
+            width: 70px;
+            height: 30px;
+            background-color: #ffffff;
+            border: 1px solid #000000;
+            position: absolute;
+            left: 970px;
+            top: 10px;
+            font-size: 14px;
+            text-align: center;
+              
+}
+
+.minibokscsem{
+            width: 70px;
+            height: 30px;
+            background-color: #ffffff;
+            border: 1px solid #000000;
+            position: absolute;
+            left: 875px;
+            top: 70px;
+            font-size: 14px;
+            text-align: center;
+              
+}
+.minibokscvosem{
+            width: 70px;
+            height: 30px;
+            background-color: #ffffff;
+            border: 1px solid #000000;
+            position: absolute;
+            left: 970px;
+            top: 70px;
+            font-size: 14px;
+            text-align: center;
+              
+}
+
+
+
+
+
+
+.mkitfuta{
+    width: 200px;
+    height: 300px;
+    position: absolute;
+
+}
+.betik{
+    width: 200px;
+    height: 300px;
+    top:50px;
+    position: absolute;
+    
+}
+.glavnya{
+    position: absolute;
+    text-align: center;
+    top: 150px;
+    font-size: 40px;
+    left: 620px;
+    
+}
+.prem{
+    position: absolute;
+    text-align: center;
+    top: 350px;
+    font-size: 40px;
+    left: 520px;
+    
+}
+.text1{
+    position: absolute;
+    text-align: left;
+    top: 450px;
+    font-size: 32px;
+    left: 320px;
+    
+}
+.text2{
+    position: absolute;
+    text-align: left;
+    top: 800px;
+    font-size: 32px;
+    left: 690px;
+    
+}
+.text3{
+    position: absolute;
+    text-align: left;
+    top: 1350px;
+    font-size: 32px;
+    left: 350px;
+    
+}
+.text4{
+    position: absolute;
+    text-align: center;
+    top: 1630px;
+    font-size: 32px;
+    left: 580px;
+    
+}
+.text5{
+    position: absolute;
+    text-align: left;
+    top: 1700px;
+    font-size: 21px;
+    left: 340px;
+    
+}
+.text6{
+    position: absolute;
+    text-align: center;
+    top: 1700px;
+    font-size: 21px;
+    left: 590px;
+    
+}
+.text7{
+    position: absolute;
+    text-align: center;
+    top: 1700px;
+    font-size: 21px;
+    left: 860px;
+    
+}
+.text8{
+    position: absolute;
+    text-align: center;
+    top: 2050px;
+    font-size: 16px;
+    left: 350px;
+    color:#c9c6c6;
+    
+}
+.text9{
+    position: absolute;
+    text-align: center;
+    top: 2110px;
+    font-size: 16px;
+    left: 350px;
+    color:#c9c6c6;
+    
+}
+.text10{
+    position: absolute;
+    text-align: center;
+    top: 2050px;
+    font-size: 16px;
+    left: 850px;
+    color:#c9c6c6;
+    
+}
+.text11{
+    position: absolute;
+    text-align: left;
+    font-size: 10px;
+    
+    
+}
+.textglavnoi{
+    position: absolute;
+    text-align: center;
+    top: 210px;
+    font-size: 14px;
+    left: 320px;
+    text-align: left;
+}
